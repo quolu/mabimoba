@@ -1,20 +1,20 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "url": "https://mabimoba.kitepon.dev",
   "result": "成功",
   "checks": [
-    "11月28日の更新を公開して確認（日本時間11月28日11時3分ごろ、fcba675）：/news/ に jp-x-2026-11-27（日本版）が出ている。/guides/jp-known-issues/ は「52件」「対応中が22件、完了が30件」に変わった。/feed.xml は200でB小町の項目が入り、共有カード（/assets/cards/news-jp-x-2026-11-27.jpg）は200。撮った2枚のカードは、題名が3行に収まっている。",
-    "check・ビルド・テスト41件は公開前に通った。Discordは2通届き（1サーバー）、成功。"
+    "The Season 1 item for Taiwan, Hong Kong, and Macau appears under its own region in the news, search, update history, and Atom feed. The public news HTML and share card match the local build.",
+    "Chromium at 390 px displayed the article without horizontal overflow. The regional filter showed only the two items for Taiwan, Hong Kong, and Macau.",
+    "The content check, build, and all 47 tests passed. Discord delivered one message to the registered server, and a dry run found no pending messages."
   ],
   "notChecked": [
-    "スマホ幅の画面は撮っていない（ニュースを1件足し、記事1本の数字と文を直しただけで、ページの作りは変えていない）。",
-    "ニュースの内容は公式Xの投稿の文の通りに書いた。ゲーム内の画面では確かめていない。"
+    "The Taiwanese patch log body was unavailable. The new item uses Nexon's official Season 1 microsite."
   ],
-  "deploymentNote": "deployは1回目で成功（auth exec経由）。Botは入れ替えていない。",
-  "revision": "fcba675749846871333e4d557acd01e9644d1064",
+  "deploymentNote": "The portal deployment succeeded. The Discord bot continued running through the content update.",
+  "revision": "30308791d864c85510a569283279636197cd66ef",
   "serverChecks": [
-    "mabimoba HTTPS health200",
-    "kitepon.dev200",
-    "bank.kitepon.dev200"
+    "mabimoba HTTPS health 200",
+    "kitepon.dev 200",
+    "bank.kitepon.dev 200"
   ]
 }
