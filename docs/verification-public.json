@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "url": "https://mabimoba.kitepon.dev",
   "result": "成功",
   "checks": [
-    "The Season 1 item for Taiwan, Hong Kong, and Macau appears under its own region in the news, search, update history, and Atom feed. The public news HTML and share card match the local build.",
-    "Chromium at 390 px displayed the article without horizontal overflow. The regional filter showed only the two items for Taiwan, Hong Kong, and Macau.",
-    "The content check, build, and all 47 tests passed. Discord delivered one message to the registered server, and a dry run found no pending messages."
+    "The public crafting and campfire guides and their search index match the local build. The update history and Atom feed contain the new entries.",
+    "Chromium at 390 px displayed both updated sections. The link from crafting opened the Grand Feast section, and both guides appeared in searches for their new content.",
+    "The content check and build passed. Discord delivered two messages to the registered server. A dry run found no pending messages."
   ],
   "notChecked": [
-    "The Taiwanese patch log body was unavailable. The new item uses Nexon's official Season 1 microsite."
+    "The Grand Feast recipes and Superior Domination Blueprint crafting were verified against official sources only. No in-game verification was performed."
   ],
-  "deploymentNote": "The portal deployment succeeded. The Discord bot continued running through the content update.",
-  "revision": "30308791d864c85510a569283279636197cd66ef",
+  "deploymentNote": "The existing Discord bot picked up the content update after the portal deployed.",
+  "revision": "dcad8ebdf43ed5f73317163929c4e86ceb07e2db",
   "serverChecks": [
     "mabimoba HTTPS health 200",
     "kitepon.dev 200",
