@@ -21,6 +21,6 @@
 - 静的HTMLをNode.jsで生成し、main-serverの専用コンテナで配信する。既存のCloudflare TunnelとCaddyを使う。
 - UI・検索・図鑑・記事は同じ構造化内容から生成する。
 - 確認は `npm run check` と `npm run build`、変更に関わるブラウザ操作と公開後smokeを行う。
-- このリポジトリはcommitと通常pushまでを完了に含める。
+- このリポジトリはcommitと、PR経由でのmainへの取り込みまでを完了に含める（mainは保護済みで直接pushできない。`docs/maintenance.md`「公開する」）。
 - 公開はorigin/mainの祖先commitだけを対象にする。共有Caddyはバックアップと構文確認後にreloadする。
 - 更新の入口と公開手順は `docs/maintenance.md` に記す。秘密情報は保存しない。

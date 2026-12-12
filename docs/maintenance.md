@@ -179,7 +179,7 @@ Xの調査は既存のxarticle connectorの `x_search` を使える。初版は�
 
 Cloudflare APIは `scripts/deploy.mjs` が手元から呼ぶ（`remote.py` は docker・Caddy・公開確認だけで、`build`・`backup-tunnel`・`verify` の3段に分けてsshで流す）。鍵は2通りで渡せる。環境変数 `CF_API_TOKEN` があればそれで直接呼ぶ（製品は認証仲介を必須にしない）。無ければ、BellTeamの認証仲介の項目 `cloudflare-ca9fed97`（`auth http`、Bearer、`/client/v4/` 以下のGET・POST・PUT）で呼ぶ。この時、鍵は仲介の中にあり、席にもmain-serverにも届かない（2026-11-28、オーナーの指示「鍵そのものを渡すな」で、旧 `auth exec` による環境変数の受け渡しから替えた。担当はサクラ）。仲介は呼び出し元を作業フォルダで見分けるので、`scripts/api-transport.mjs` が席のフォルダ（クローンの2つ上）で `auth http` を起こす。公開は `node scripts/deploy.mjs [commit]`（`npm run deploy`）でそのまま流す。仲介が使えず `CF_API_TOKEN` も無ければ、ssh する前に `CF_API_TOKEN_MISSING` で止まる。
 
-1. 対象ファイルだけをcommitし、通常pushする。
+1. 対象ファイルだけをcommitする。mainは保護されていて直接pushできない（2026-12-12、全公開リポジトリのmain施錠）。作業ブランチをpushしてPRを作り、必須チェック `check`（`.github/workflows/pr.yml`: `npm run check` と `npm test`）が緑になってからマージし、`git pull --ff-only` で手元のmainを合わせる。
 2. cleanなcheckoutで `npm run deploy` を実行する。
 3. `deploy` はoriginの既定ブランチの祖先であることを確認し、そのcommitからサーバーのコンテナを構築する。専用コンテナだけを更新する。
 4. 初回だけCaddy・Tunnel・DNSに新規ホストを追加する。Caddyのtarバックアップ、候補の構文確認、reloadを実行する。共有コンテナは再起動しない。
