@@ -1259,6 +1259,19 @@
       "alt": "エリンの地図の一部。メニューの背景",
       "caption": "日本公式のワールドマップの一部（© NEXON Co., Ltd. & devCAT CO., LTD.）",
       "file": "erin/sidebar-map.webp"
+    },
+    {
+      "name": "お知らせの画像：甘～い冬祭りケーキ！",
+      "url": "https://dszw1qtcnsa5e.cloudfront.net/community/20261222/1ce5022a-4cea-496b-84e7-759950e74ef6/bnrmm20261223SweetCake900x675news.png",
+      "dimensions": [
+        900,
+        675
+      ],
+      "sourcePage": "https://mabinogimobile.nexon.co.jp/news/event/3610268",
+      "note": "日本公式のお知らせに掲載された画像。権利者はNEXON Co., Ltd. / devCAT CO., LTD.",
+      "alt": "日本公式のお知らせ「甘～い冬祭りケーキ！」の画像",
+      "caption": "日本公式のお知らせの画像（© NEXON Co., Ltd. & devCAT CO., LTD.）",
+      "file": "notices/jp-cake-2026-12-23.webp"
     }
   ],
   "rightsObserved": "公式フッターにAll Rights reserved表記あり。画像の再配布・加工・ファンサイト利用を明示許可する素材利用規定は今回の確認範囲では未確認。"
