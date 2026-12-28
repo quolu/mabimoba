@@ -1285,6 +1285,32 @@
       "alt": "日本公式のお知らせ「冬祭りオンタイム」の画像",
       "caption": "日本公式のお知らせの画像（© NEXON Co., Ltd. & devCAT CO., LTD.）",
       "file": "notices/jp-ontime-2026-12-24.webp"
+    },
+    {
+      "name": "お知らせの画像：新春イベント",
+      "url": "https://dszw1qtcnsa5e.cloudfront.net/community/20261224/a4ede041-0f21-4bc2-af97-7a063c5ed1ef/bnrmm20261230NewyearNotice900x675news.png",
+      "dimensions": [
+        900,
+        675
+      ],
+      "sourcePage": "https://mabinogimobile.nexon.co.jp/news/notice/3611710",
+      "note": "日本公式のお知らせに掲載された画像。権利者はNEXON Co., Ltd. / devCAT CO., LTD.",
+      "alt": "日本公式のお知らせ「エリン新春イベントのご案内」の画像",
+      "caption": "日本公式のお知らせの画像（© NEXON Co., Ltd. & devCAT CO., LTD.）",
+      "file": "notices/jp-newyear-2026-12-28.webp"
+    },
+    {
+      "name": "お知らせの画像：2027年1〜3月ロードマップ",
+      "url": "https://pbs.twimg.com/media/Hag5QAhaUAAuSxw.jpg?name=orig",
+      "dimensions": [
+        1200,
+        1600
+      ],
+      "sourcePage": "https://x.com/MabinogiM_JP/status/2137020980065411107",
+      "note": "日本公式Xの投稿に掲載された画像。権利者はNEXON Co., Ltd. / devCAT CO., LTD.",
+      "alt": "2027年1月から3月のアップデートロードマップ。1月は100日記念・ギルド艦船・召喚椅子・HELL6、2月は女神降臨第3章とパラディン・新地域・新ダンジョン、3月は暗黒術師・バンガードブリーチ・誓約式",
+      "caption": "日本公式Xの画像（© NEXON Co., Ltd. & devCAT CO., LTD.）",
+      "file": "notices/jp-roadmap-2026-12-27.webp"
     }
   ],
   "rightsObserved": "公式フッターにAll Rights reserved表記あり。画像の再配布・加工・ファンサイト利用を明示許可する素材利用規定は今回の確認範囲では未確認。"
